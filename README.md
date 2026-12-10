@@ -1,13 +1,14 @@
 # 🚨 incidentOracle
 
-**DORA Execution MCP Server** — 12 tools | Part of [ToolOracle](https://tooloracle.io)
+> **Status (2026-12-10): temporarily unavailable.** The endpoint answers HTTP 503; the server is not available for use and nothing is sold for it.
+
+**DORA Execution MCP Server** | Part of [ToolOracle](https://tooloracle.io)
 
 ![Tools](https://img.shields.io/badge/MCP_Tools-12-10B898?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Live-00C853?style=flat-square)
-![Tier](https://img.shields.io/badge/Tier-Enterprise-FF6D00?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Unavailable-9E9E9E?style=flat-square)
 ![Bus](https://img.shields.io/badge/Oracle_Bus-Connected-00C853?style=flat-square)
 
-## Quick Connect
+## Quick Connect (unavailable: endpoint answers HTTP 503)
 
 ```bash
 # Claude Desktop / Cursor / Windsurf
@@ -45,27 +46,21 @@ npx -y mcp-remote https://tooloracle.io/incident/mcp/
 
 ## Pricing
 
-| Tier | Rate Limit | Price |
-|------|-----------|-------|
-| Free | 10 calls/day | €0 |
-| Pro | 1,000 calls/day | €99/month |
-| Enterprise | Unlimited | Custom |
-
-> **Note:** This is a compliance oracle. Full tool access requires a Pro or Enterprise subscription. Free tier includes read-only assessment tools.
+Not available while the server is unavailable (no free tier, no paid tier). ToolOracle's paid endpoints (x402-v2, USDC on Base) are listed at https://tooloracle.io/.well-known/x402.
 
 ## Part of ToolOracle
 
-incidentOracle is one of **42 specialized MCP servers** in the [ToolOracle](https://tooloracle.io) ecosystem — the largest collection of production-ready MCP tools for AI agents.
+incidentOracle is one of **42 specialized MCP servers** in the [ToolOracle](https://tooloracle.io) ecosystem.
 
 ### DORA Coverage
 
 **Related Oracles:**
 - [FeedOracle](https://feedoracle.io) — Evidence-grade compliance data infrastructure
-- [ToolOracle](https://tooloracle.io) — 42 Oracles, 390+ MCP Tools
+- [ToolOracle](https://tooloracle.io) — MCP server platform
 
 ## Links
 
-- 🌐 Live: `https://tooloracle.io/incident/mcp/`
+- 🌐 Endpoint (unavailable, HTTP 503): `https://tooloracle.io/incident/mcp/`
 - 📚 Docs: [tooloracle.io/docs](https://tooloracle.io/docs)
 - 🏠 Platform: [tooloracle.io](https://tooloracle.io)
 
